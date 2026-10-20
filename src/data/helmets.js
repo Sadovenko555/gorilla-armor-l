@@ -39,7 +39,7 @@ export const helmetsData = [
     id: 'romance-alexander',
     name: 'Romance Of Alexander',
     image: '/images/romance-alexander.png',
-    basePrice: 740,
+    basePrice: 760,
     specs: { dome: '2.5 mm hardened steel', visor: '2 mm hardened steel + 1 mm Cross', weight: '7 kg ± 0.3 kg' },
     options: {
       chinPlate: [
