@@ -30,9 +30,9 @@ const galleryImages = [
   { id: 22, src: '/images/22.webp',alt: 'Gorilla Armor Custom Helmet 22' },
   { id: 23, src: '/images/23.webp',alt: 'Gorilla Armor Custom Helmet 23' },
   { id: 24, src: '/images/24.webp',alt: 'Gorilla Armor Custom Helmet 24' },
-  { id: 25, src: '/images/24.webp',alt: 'Gorilla Armor Custom Helmet 25' },
-  { id: 26, src: '/images/24.webp',alt: 'Gorilla Armor Custom Helmet 26' },
-  { id: 27, src: '/images/24.webp',alt: 'Gorilla Armor Custom Helmet 27' },
+  { id: 25, src: '/images/25.webp',alt: 'Gorilla Armor Custom Helmet 25' },
+  { id: 26, src: '/images/26.webp',alt: 'Gorilla Armor Custom Helmet 26' },
+  { id: 27, src: '/images/27.webp',alt: 'Gorilla Armor Custom Helmet 27' },
 
   
 ];
